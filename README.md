@@ -74,7 +74,7 @@ Fisher-Jenks class: **5** (the highest; class 5 runs from 25.89 to 37.68 and hol
 
 ## Question 5: Critique and redesign
 
-Chapter 7 checklist (Table 7.6) weaknesses of my Fisher-Jenks map:
+Weaknesses of my Fisher-Jenks map:
 1. **Color and classes:** Natural breaks are awkward numbers (2.75, 8.39, 15.84, 25.89) that would change with any
    new survey, and one class holds 71 of 126 districts, including every zero, so zero cannot be told from 2.7%.
 2. **Rate or count / small numbers:** Each share is an estimate from a sample, and
